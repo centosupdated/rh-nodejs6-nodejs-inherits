@@ -4,7 +4,7 @@
 
 Name:       %{?scl_prefix}nodejs-inherits
 Version:    2.0.0
-Release:    15%{?dist}
+Release:    16%{?dist}
 Summary:    A tiny simple way to do classic inheritance in js
 License:    WTFPL
 Group:      Development/Libraries
@@ -86,6 +86,9 @@ EOF
 %doc README.md LICENSE
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.0.0-16
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Sun Feb 14 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.0.0-15
 - rebuilt
 
